@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+
+.hero{
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    background-image: url("./sky.jpg");
+    background-position: center;
+    background-size: cover;
+
+}
+
+.road{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 20rem;
+    width: 500%;
+    animation: road 5s linear infinite;
+    background-image: url("./road.jpg");
+}
+@keyframes road{
+    100%{
+        transform: translateX(-200rem);
+    }
+}
+
+.city{
+    position: absolute;
+    left: 0;
+    bottom: 20rem;
+    background-image: url("./city.png");
+    height: 20rem;
+    width: 500%;
+    animation: city 8s linear infinite;
+z-index: 2;}
+@keyframes city{
+    100%{
+        transform: translateX(-100rem);
+    }
+}
+
+
+.car{
+    position: absolute;
+    width: 30rem;
+    left: 35%;
+    bottom: 10rem;
+    z-index: 10;
+    
+}
+.car img{
+    width: 100%;
+    animation: car 1s linear infinite;
+}
+
+@keyframes car{
+    0%{
+        transform: translateY(-.5rem);
+    }
+    50%{
+        transform: translateY(.5rem);
+    }
+    100%{
+        transform: translateY(-.5rem);
+    }
+}
+
+.wheel{
+    position: absolute;
+    left: 35%;
+    z-index: 9;
+    bottom: 15rem;
+}
+.wheel img{
+    height: 5.5rem;
+    width: 5.5rem;
+    animation:wheel 1s linear infinite;
+
+}
+.front-wheel{
+    position: absolute;
+    top: -1.5rem;
+    left: 2.5rem;
+}
+.back-wheel{
+    position: absolute;
+    top: -1.5rem;
+    left: 21rem;
+}
+@keyframes wheel{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.plane{
+    position: absolute;
+    width: 10rem;
+    left: 0;
+    bottom: 40rem;
+
+}
+
+.plane img{
+    width: 100%;
+    animation: plane 5s linear infinite;
+}
+@keyframes plane{
+    
+    100%{
+        transform: translateX(100vw);
+
+    }
+
+}
+
